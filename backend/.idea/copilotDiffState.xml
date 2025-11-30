@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/backend/src/main/java/com/frankenstein/frankeinstein/entity/Estado_stock.java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/backend/src/main/java/com/frankenstein/frankeinstein/entity/Estado_stock.java" />
+              <option name="originalContent" value="package com.frankenstein.frankeinstein.entity;&#10;&#10;public enum EstadoStock {&#10;    DISPONIBLE,&#10;    AGOTADO,&#10;    VENCIDO&#10;}&#10;" />
+              <option name="updatedContent" value="package com.frankenstein.frankeinstein.entity;&#13;&#10;&#13;&#10;public enum EstadoStock {&#13;&#10;    DISPONIBLE,&#13;&#10;    AGOTADO,&#13;&#10;    VENCIDO&#13;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
